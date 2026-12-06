@@ -1,14 +1,3 @@
-"""
-Universidad Nacional Abierta y a Distancia
-Escuela de Ciencias Básicas Tecnología e Ingeniería ECBTI
-Ingeniería de Sistemas
-Fundamentos de Programación
-Carlos Mauricio Gómez Contreras
-1090526484
-Curso: 213022_803
-Código Fuente: autoría propia
-
-"""
 print("***Bienvenido al sistema para calculo de jornadas laborales***")
 print("************************SOFTCAJOL**************************")
 print("por favor ingrese las horas laboradas por cada empleado")
